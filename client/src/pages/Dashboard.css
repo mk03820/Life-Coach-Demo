@@ -1,0 +1,164 @@
+.dashboard {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.gpts-section,
+.conversations-section {
+  margin-bottom: 40px;
+}
+
+.gpts-section h2,
+.conversations-section h2 {
+  color: white;
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.gpts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.gpt-card {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.gpt-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+}
+
+.gpt-card h3 {
+  color: #333;
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.gpt-card p {
+  color: #666;
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+.btn-start-chat {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border-radius: 6px;
+  font-weight: 600;
+  transition: transform 0.2s;
+}
+
+.btn-start-chat:hover {
+  transform: translateY(-2px);
+}
+
+.conversations-list {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+.conversation-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  border-bottom: 1px solid #eee;
+  transition: background 0.2s;
+}
+
+.conversation-item:last-child {
+  border-bottom: none;
+}
+
+.conversation-item:hover {
+  background: #f9f9f9;
+}
+
+.conversation-info h4 {
+  color: #333;
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.conversation-meta {
+  color: #999;
+  font-size: 14px;
+  display: flex;
+  gap: 15px;
+}
+
+.gpt-name {
+  color: #667eea;
+  font-weight: 600;
+}
+
+.conversation-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.btn-continue {
+  padding: 8px 20px;
+  background: #667eea;
+  color: white;
+  border-radius: 6px;
+  font-weight: 500;
+  transition: background 0.2s;
+}
+
+.btn-continue:hover {
+  background: #5568d3;
+}
+
+.btn-delete {
+  padding: 8px 20px;
+  background: #f44336;
+  color: white;
+  border-radius: 6px;
+  font-weight: 500;
+  transition: background 0.2s;
+}
+
+.btn-delete:hover {
+  background: #d32f2f;
+}
+
+.empty-state {
+  background: white;
+  padding: 40px;
+  text-align: center;
+  color: #666;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+@media (max-width: 768px) {
+  .gpts-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .conversation-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .conversation-actions {
+    width: 100%;
+  }
+
+  .btn-continue,
+  .btn-delete {
+    flex: 1;
+  }
+}
